@@ -1,0 +1,6 @@
+{
+  "name": "Landfill Explorer",
+  "description": "A 3D interactive environment to explore a virtual landfill and visit different points of interest.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
